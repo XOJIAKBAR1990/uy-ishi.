@@ -1,0 +1,41 @@
+body{
+    background-color: blue;
+}
+
+.kattakarobka1{
+    text-align: center;
+    background-color: rgb(76, 76, 235)
+    
+}
+
+.a33{
+     width: 200px;
+    height: 200px;
+}
+
+   
+.rasm{
+    
+    background-color: darkblue;
+    text-align: center;
+    width: 200px;
+    height: 200px;
+    border: 5px;
+}
+
+table{
+    border-radius: 1px solid black;
+    background-color: darkblue;
+}
+
+.h33{
+    color: orange;
+}
+
+p{
+    text-align: center;
+}
+
+
+
+
